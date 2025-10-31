@@ -1,6 +1,6 @@
 using UnityEngine;
 
-public class Ex1 : MonoBehaviour
+public class Ex2 : MonoBehaviour
 {
     public float speed = 0.0f;
     public float moved = 0.0f;
